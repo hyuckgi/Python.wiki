@@ -117,4 +117,18 @@ print y
 
 # Unit 3
 
+DATA : number, string, Boolean 
+
+OPERATION : +, *, and, or 
+
+COMMAND : assignment, input/out, conditionals, loop mechanisms(while)
+
+comment, type checking, branch test == good == good style == good programming
+
+Iterative programs
+1. choose variable that "count"
+2. initialize outside the loop 
+3. setup end test(variable)
+4. construct block
+
 
