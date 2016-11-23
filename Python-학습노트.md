@@ -1,11 +1,9 @@
 
-# 1주차
-
 [인프런 MIT공개강좌 ](https://www.inflearn.com/course/mit-%EA%B3%B5%EA%B0%9C%EA%B0%95%EC%A2%8C-python/)
-
 
 ***
 
+# Unit 1 
 
 Think like computer Scientist
 
@@ -41,6 +39,10 @@ Value
 operator 
 1. 사칙연산 : +, -, *, / 
 
+
+***
+
+# Unit 2 
 value & type
 combine expression : operand & operator 
 interpreter : eval & prints 
@@ -75,16 +77,44 @@ else :
    Block of instruction
 ```
 
-if조건만을 사용할 수 있다. 
+```python
+if <some test> :
+   Block of instruction
+elif :
+   Block of instruction
+else :
+   Block of instruction
+```
 
-반복문 
+if조건만 단독으로 사용할 수도 있다. 
+Boolean Combination : 논리적인 명령문을 가지고 and, or, not으로 조합하여 더 복잡한 명령문을 만들 수 있다. ==> 이것을 test로서 명령문의 값을 사용한다. 
+and : 두 인자 모두 true이면 true 
+or : 두 인자 중 하나가 true이면 true
+not : 두 인자 모두 false이면 true 
 
-조건문
-
-분기문 
-
+각 sequence를 순서대로 테스트 할 수 있다. 
+type Boolean : true or false 
 
 
+iteration or loop 
 
+```python 
+y=0
+x=3
+itersLeft = x
+while(itersLeft > 0):
+    y = y + x 
+    itersLeft = itersLeft - 1 
+print y 
+```
+
+1. block안에 test를 포함해야한다.(반복문을 빠져나올 수 있게)
+   => test는 변하고 있는 변수를 포함해야 한다. 그렇지 않으면 test는 항상 옳을 것이다. 
+   => 변수는 loop밖에서 초기화되어야 한다. 그리고 loop내부가 바뀌어야 한다. 그러면 test가 바뀔 것이다. 
+
+
+***
+
+# Unit 3
 
 
