@@ -35,8 +35,55 @@ Think like computer Scientist
 
 
 Value 
-1. Number : ex) 1, 3,233.4443  -  INT  FLOAT
-2. string : "auto", "mom"    - STRING
+1. Number : ex) 1, 3,233.4443  -  type {INT,  FLOAT}
+2. string : "auto", "mom"    -  type{STRING}
+
+operator 
+1. 사칙연산 : +, -, *, / 
+
+value & type
+combine expression : operand & operator 
+interpreter : eval & prints 
+script : no print unless explicit 
+
+
+type checking 
+operator procedure 
+우선순위 : ** > *,/ > +,_
+의심이 들때는 ()를 사용
+
+변수Assignment ex) x=3  value에게 링크, 포인터를 준다. 
+
+type of valuable 
+
+dynamic type 
+
+don't change type 
+value used any place 
+
+statements = legal command ex)print, assignment 
+
+comment = # 
+
+branching program : 어떤 세트에 기반하여 명령문의 순서를 바꿀 수 있는 것, 테스트는 대부분 변수 
+conditional은 : 이 중요하다. 명령의 블록을 식별. :은 블록의 시작, carriage는 끝 
+
+if<some test> : 
+  |
+  | Block of instruction
+  | 
+else : 
+  |
+  | Block of instruction
+  |
+
+if조건만을 사용할 수 있다. 
+
+반복문 
+
+조건문
+
+분기문 
 
 
 
