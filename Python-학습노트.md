@@ -68,14 +68,12 @@ comment = #
 branching program : 어떤 세트에 기반하여 명령문의 순서를 바꿀 수 있는 것, 테스트는 대부분 변수 
 conditional은 : 이 중요하다. 명령의 블록을 식별. :은 블록의 시작, carriage는 끝 
 
-if<some test> : 
-  |
-  | Block of instruction
-  | 
-else : 
-  |
-  | Block of instruction
-  |
+```python
+if <some test> :
+   Block of instruction
+else :
+   Block of instruction
+```
 
 if조건만을 사용할 수 있다. 
 
