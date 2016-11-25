@@ -129,6 +129,18 @@ Iterative programs
 1. choose variable that "count"
 2. initialize outside the loop 
 3. setup end test(variable)
-4. construct block
+4. construct block code : changing variable 
+5. what to do when done 
+
+Flow chart 
+반복문 : linear process  start -> initialize  varialbe -> test -> branch -> test or output -> branch -> test or output...
+조건문 :  start -> test -> branch -> test or output
+
+hand simulate is important 
+
+Defensive programming
+
+Exhaustive enumeration(철저한 계산) 
+1.try all reasonable value until you find solution 
 
 
