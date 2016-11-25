@@ -143,4 +143,48 @@ Defensive programming
 Exhaustive enumeration(철저한 계산) 
 1.try all reasonable value until you find solution 
 
+for loop 
+
+```python
+for <some varialbe> in <some collection>
+  block code
+```
+
+```python
+x = 10
+for i in range(1,x) : 
+   if x%1 == 0 :
+       print 'divisor ', i
+```
+
+
+Tuple : ordered sequence of elements(immutable)
+
+```python 
+foo = (1, 2, 3, 4, 5)
+
+selection foo[-1] ## == 5
+selection foo[-2] ## == 4
+slice foo[1:3] ## == (2,3)
+slicing foo[:3] ## == (1,2,3)
+slicing foo[2:] ## == (4,5)
+```
+
+```python 
+x = 100 
+divisors = ()
+for i in range(1, x):
+   if x%i == 0 :
+      divisors = divisors + (i, )
+```
+
+
+List 
+```python
+sumDigits = 0
+for c in str(1952):
+    sumDigits += int(c)
+```
+
+    
 
