@@ -1,1 +1,1 @@
-Welcome to the Python wiki!
+혼자 공부하는 공간
